@@ -1,0 +1,60 @@
+[
+    {
+        "ID": 11,
+        "Название": "Контейнер #11",
+        "Фото": [
+            "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/ad3/ad380bb67758d72b8280e76948e85954/562daaa60c52f084b18b74f9619258af.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/4e0/4e0f4984a6cde7e27d4b6fa6e1abd602/d39e2efba297c1e95f8b916e642f0f28.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/e4a/e4aacc9e91060cc3bdde51d7b542f5ea/20a6ec62752c0f0eba47fb7ea200bd3d.png"
+        ],
+        "Цена": "60 000.00 ₽",
+        "Тип_контейнера": "10 фут",
+        "Класс_качества": "Новый",
+        "Фото_превью": "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png"
+    },
+    {
+        "ID": 5,
+        "Название": "Контейнер #5",
+        "Фото": [
+            "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/ad3/ad380bb67758d72b8280e76948e85954/562daaa60c52f084b18b74f9619258af.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/4e0/4e0f4984a6cde7e27d4b6fa6e1abd602/d39e2efba297c1e95f8b916e642f0f28.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/e4a/e4aacc9e91060cc3bdde51d7b542f5ea/20a6ec62752c0f0eba47fb7ea200bd3d.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/f70/f70b4b02b49219bd44b60480a36f0ee4/40b77afa5faa5d0f8bdd9453a935d06c.png"
+        ],
+        "Цена": "76 000.00 ₽",
+        "Тип_контейнера": "10 фут",
+        "Класс_качества": "Новый",
+        "Фото_превью": "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png"
+    },
+    {
+        "ID": 3,
+        "Название": "Контейнер #3",
+        "Фото": [
+            "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/2f8/2f89b636261e32406a07d4002b8bd292/caaca674f8b782f0196e4f2f6a6ccd8a.pmc",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/e4a/e4aacc9e91060cc3bdde51d7b542f5ea/20a6ec62752c0f0eba47fb7ea200bd3d.png"
+        ],
+        "Цена": "50 000.00 ₽",
+        "Тип_контейнера": "20 фут 2.6",
+        "Класс_качества": "Б/У",
+        "Фото_превью": "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png"
+    },
+    {
+        "ID": 1,
+        "Название": "Контейнер #1",
+        "Фото": [
+            "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/2f8/2f89b636261e32406a07d4002b8bd292/caaca674f8b782f0196e4f2f6a6ccd8a.pmc",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/b8a/b8a286f55277a99ca100afd1d08283df/22c92a4e3c6723f970909fb38ddca18c.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png",
+            "https://cdn-ru.bitrix24.ru/b35025894/main/ad3/ad380bb67758d72b8280e76948e85954/562daaa60c52f084b18b74f9619258af.png"
+        ],
+        "Цена": "100 000.00 ₽",
+        "Тип_контейнера": "20 фут 2.6",
+        "Класс_качества": "Новый",
+        "Фото_превью": "https://cdn-ru.bitrix24.ru/b35025894/main/5c3/5c3495ee0b6b67a2f0df8c8dfba01a17/ee996c3754f3629e67603cfe5173c72f.png"
+    }
+]
